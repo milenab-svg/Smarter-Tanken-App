@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smarter Tanken App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <header>
+    <h1>⛽ Smarter Tanken</h1>
+    <p>Finde die günstigsten Tankstellen in deiner Nähe!</p>
+  </header>
+
+  <main>
+    <section id="controls">
+  <label for="fuelType">Kraftstoff:</label>
+  <select id="fuelType">
+    <option value="e5">Super E5</option>
+    <option value="e10">Super E10</option>
+    <option value="diesel" selected>Diesel</option>
+  </select>
+
+  <label for="radius">Umkreis (km):</label>
+  <input type="number" id="radius" value="5" min="1" max="20">
+
+  <button id="findBtn">Tankstellen finden</button>
+</section>
+
+    <section id="map"></section>
+
+    <section id="results">
+      <h2>Ergebnisse:</h2>
+      <ul id="stationList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Erstellt von Julia, Stefanie und Milena – THI Internettechnologien</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

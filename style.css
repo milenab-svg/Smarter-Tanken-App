@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f6f8fa;
+}
+
+header {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+#controls {
+  text-align: center;
+  padding: 1rem;
+}
+
+#controls input, #controls button 
+  #controls select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  margin: 0.3rem;
+}
+
+#map {
+  height: 400px;
+  margin: 0 auto;
+  width: 90%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+#results {
+  width: 90%;
+  margin: 1rem auto;
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+#stationList {
+  list-style: none;
+  padding: 0;
+}
+
+#stationList li {
+  border-bottom: 1px solid #ddd;
+  padding: 0.5rem 0;
+}
+
+#stationList a {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  margin-top: 0.3rem;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+#stationList a:hover {
+  background-color: #0056b3;
+}
